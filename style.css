@@ -1,0 +1,82 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    text-decoration: none;
+
+}
+header{
+    width: 100%;
+    height: 300px;
+    background:lightblue;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 10%;
+}
+img{
+    width: 400px;
+    height: 200px;
+}
+#BtnHeader{
+    display: flex;
+    flex-direction: row;
+    gap: 25px;
+list-style-type: none;
+justify-content: end;
+padding-top: 10px;
+
+}
+.liHeader{
+    font-size: 20px;
+color: black;
+background:white;
+padding: 10px;
+border-radius: 15px;
+}
+section{
+    display: flex;
+    flex-direction: row;
+}
+
+ #Art1{
+    width: 30%;
+    padding: 20px 25px 0 15px;
+ }
+ #Art2{
+    width: 70%;
+    padding: 20px 25px 0 15px;
+   
+ }
+ #Art1 p{
+    padding-top: 15px;
+    color: aliceblue;
+    font-size: 14px;
+ }
+ #Art2 #ulArt2{
+    display: flex;
+    flex-direction: row;
+    list-style: none;
+    
+    gap: 15px;
+    justify-content: center;
+}
+#Art2 #ulArt2 li{
+    background: rgb(98, 162, 214);
+    padding: 20px;
+    border-radius: 15px;
+}
+#ulArt3 {
+    background: rgb(201, 226, 233);
+    list-style: none;
+    padding-top: 20px;
+}
+#ulArt3 li{
+    padding-top: 40px;
+    
+}
+.star{
+    width: 15px;
+    height: 15px;
+}
+
